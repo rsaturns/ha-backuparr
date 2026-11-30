@@ -3,6 +3,8 @@
 See in Home Assistant whether your [Backuparr](https://github.com/rsaturns/backuparr)
 backups worked, and use it in dashboards and automations.
 
+**[Backuparr's website](https://backuparr.com)**
+
 ![The Backuparr device in Home Assistant](https://raw.githubusercontent.com/rsaturns/ha-backuparr/main/images/device.png)
 
 <!-- ha-marketplace:exclude-start -->
