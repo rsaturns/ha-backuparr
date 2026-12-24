@@ -18,7 +18,7 @@ from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ec
 from cryptography.x509.oid import NameOID
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.backuparr.api import (
     BackuparrClient,
@@ -258,7 +258,7 @@ async def test_a_new_key_raises_a_repair_that_trusts_it(hass: HomeAssistant, bac
 
     manager = repairs_flow_manager(hass)
     assert manager is not None
-    result = await manager.async_init(DOMAIN, data={"issue_id": issue_id})
+    result = await manager.async_init(DOMAIN, context={"issue_id": issue_id})
     assert result["step_id"] == "confirm"
     assert result["description_placeholders"]["fingerprint"] == new.fingerprint
     result = await manager.async_configure(result["flow_id"], {})
