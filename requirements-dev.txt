@@ -3,4 +3,4 @@
 # it, and pip would otherwise take the newest one, which may not fit.
 # Dependabot keeps this and ruff up to date.
 pytest-homeassistant[bluetooth]==2026.12.2
-ruff==0.17.6
+ruff==0.17.8
