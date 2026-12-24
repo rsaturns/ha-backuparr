@@ -1,4 +1,6 @@
-# Home Assistant's test harness, pinned to the release it ships with
-# (it pins homeassistant itself). Dependabot keeps both up to date.
-pytest-homeassistant-custom-component==0.13.375
+# Home Assistant's own test kit, which pins the homeassistant release it
+# belongs to. Its bluetooth extra pins habluetooth: the kit's fixtures patch
+# it, and pip would otherwise take the newest one, which may not fit.
+# Dependabot keeps this and ruff up to date.
+pytest-homeassistant[bluetooth]==2026.12.2
 ruff==0.17.6
